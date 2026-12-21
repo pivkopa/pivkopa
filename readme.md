@@ -1,21 +1,12 @@
-# 👋 Hi there!
+# amor fati
 
-Experienced full-stack developer with a focus on front-end technologies, skilled in HTML/CSS, JavaScript, and React.
+Software Engineer shipping end-to-end web systems.
+Focused on resilient APIs, clean data models, and interfaces that stay out of the way.
 
-Demonstrates strong problem-solving skills with success in algorithmic challenges on platforms like Codewars. Works effectively with fellow developers on full-stack team projects.
-Current expertise includes React, Node.js, TypeScript, and SQL.
+System design, data integrity, and AI-native workflows (MCP, agentic tooling, tight production loops). Taking ambiguous problems from rough idea to production.
 
-## Top projects
-- [Nice Gadgets Store](https://product-catalog-iota.vercel.app/) | [Code](https://github.com/fe-nov23-Skynet/product_catalog) - Dynamic fully functional e-comerce web app
-- [BOSE Lending Page](https://pivkopa.github.io/layout_landing-page/#) | [Code](https://github.com/pivkopa/layout_landing-page/tree/develop) - Stylish, responsive landing page.
-- [Todo App](https://pivkopa.github.io/react_todo-app-with-api/) | [Code](https://github.com/pivkopa/react_todo-app-with-api/tree/master) - Dynamic Todo App using React and TypeScript, integrating it with a backend API.
-- [2048 Game](https://pivkopa.github.io/js_2048_game/) | [Code](https://github.com/pivkopa/js_2048_game) - A fully functional 2048 game using JavaScript.
+### Stack
 
-## Top technologies
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,scss,ts,react,redux,nodejs,nextjs,express,postgresql,mongodb,sequelize,prisma,jquery,materialui,git,github,gitlab,npm,vscode,figma)](https://skillicons.dev)
-
-- HTML/CSS, JavaScript, Typescript, React, React Native
-- Redux, React Router, Material UI, Bulma
-- Node.js, express.js, Next.js, REST API
-- SQL, PostgreSQL, MongoDB, Sequelize
-- Git, NPM, GitLab
+* **Core:** TypeScript, JavaScript, React, Next.js, Node.js, NestJS, Tailwind CSS
+* **Data:** PostgreSQL, MongoDB, Redis, Prisma, SQL
+* **Infra & Craft:** Docker, REST APIs, web performance (Core Web Vitals), AI-assisted engineering
