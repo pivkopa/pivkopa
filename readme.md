@@ -13,5 +13,4 @@ System design, data integrity, and AI-native workflows (MCP, agentic tooling, ti
 
 ---
 
-> *"Danger always strikes when everything seems fine."*  
-> *"I don't care about the money. Wait - yes I do."*
+> *'Member when we wrote code? Oh, I 'member! 🍇 'Member writing regex by hand just to feel something? 'Member blaming a human for the bad code? Oh yeah, I 'member.*
